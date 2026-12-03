@@ -77,7 +77,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : ""
           }
         },
@@ -177,7 +177,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : " – %lld"
           }
         },
@@ -277,8 +277,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "'Сейчас играть' была единственной опцией в предыдущих версиях и работает со всеми медиа-приложениями."
+            "state" : "translated",
+            "value" : "В предыдущих версиях «Сейчас играет» было единственным источником. Он работает со всеми приложениями для воспроизведения."
           }
         },
         "tr" : {
@@ -377,7 +377,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "(%@)"
           }
         },
@@ -477,8 +477,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%.0f секунды"
+            "state" : "translated",
+            "value" : "%.0f с"
           }
         },
         "tr" : {
@@ -577,8 +577,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%.1fs"
+            "state" : "translated",
+            "value" : "%.1f с"
           }
         },
         "tr" : {
@@ -677,7 +677,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%@"
           }
         },
@@ -777,7 +777,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%d%%"
           }
         },
@@ -877,7 +877,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld"
           }
         },
@@ -977,7 +977,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld%%"
           }
         },
@@ -1077,8 +1077,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "• Исправления ошибок"
+            "state" : "translated",
+            "value" : "• Исправлены ошибки"
           }
         },
         "tr" : {
@@ -1177,8 +1177,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "• повышение эффективности"
+            "state" : "translated",
+            "value" : "• Повышена производительность"
           }
         },
         "tr" : {
@@ -1277,8 +1277,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "• New feature 1"
+            "state" : "translated",
+            "value" : "• Новая функция 1"
           }
         },
         "tr" : {
@@ -1377,7 +1377,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "О программе"
           }
         },
@@ -1477,8 +1477,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Основной цвет"
+            "state" : "translated",
+            "value" : "Цвет акцента"
           }
         },
         "tr" : {
@@ -1577,8 +1577,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Доступ запрещен"
+            "state" : "translated",
+            "value" : "Доступ запрещён"
           }
         },
         "tr" : {
@@ -1677,8 +1677,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Accessibility access is required to replace the system HUD."
+            "state" : "translated",
+            "value" : "Для замены системных индикаторов нужен доступ в разделе «Универсальный доступ»."
           }
         },
         "tr" : {
@@ -1777,7 +1777,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Добавить"
           }
         },
@@ -1878,7 +1878,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Добавить вручную"
           }
         },
@@ -1978,7 +1978,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Добавить визуализатор"
           }
         },
@@ -2078,7 +2078,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Дополнительные возможности"
           }
         },
@@ -2178,8 +2178,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Advanced"
+            "state" : "translated",
+            "value" : "Дополнительно"
           }
         },
         "tr" : {
@@ -2278,8 +2278,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "All-day"
+            "state" : "translated",
+            "value" : "Весь день"
           }
         },
         "tr" : {
@@ -2378,7 +2378,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Разрешить доступ"
           }
         },
@@ -2478,8 +2478,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Always show full event titles"
+            "state" : "translated",
+            "value" : "Всегда показывать полные названия событий"
           }
         },
         "tr" : {
@@ -2578,7 +2578,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Всегда показывать вкладки"
           }
         },
@@ -2678,7 +2678,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Значок приложения"
           }
         },
@@ -2778,7 +2778,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Внешний вид"
           }
         },
@@ -2878,8 +2878,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Auto-scroll to next event"
+            "state" : "translated",
+            "value" : "Автоматически прокручивать до следующего события"
           }
         },
         "tr" : {
@@ -2978,8 +2978,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Автоматически проверять наличие обновлений"
+            "state" : "translated",
+            "value" : "Автоматически проверять обновления"
           }
         },
         "tr" : {
@@ -3078,8 +3078,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Автоматически скачивать обновления"
+            "state" : "translated",
+            "value" : "Автоматически загружать обновления"
           }
         },
         "tr" : {
@@ -3178,8 +3178,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Автоматически переключать экраны"
+            "state" : "translated",
+            "value" : "Автоматически переключаться между дисплеями"
           }
         },
         "tr" : {
@@ -3278,8 +3278,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Батарея"
+            "state" : "translated",
+            "value" : "Аккумулятор"
           }
         },
         "tr" : {
@@ -3378,8 +3378,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Информация о батарее"
+            "state" : "translated",
+            "value" : "Сведения об аккумуляторе"
           }
         },
         "tr" : {
@@ -3478,8 +3478,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Параметры батареи"
+            "state" : "translated",
+            "value" : "Настройки аккумулятора"
           }
         },
         "tr" : {
@@ -3578,8 +3578,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Состояние батареи"
+            "state" : "translated",
+            "value" : "Состояние аккумулятора"
           }
         },
         "tr" : {
@@ -3678,8 +3678,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Boost your productivity with Clipboard Manager"
+            "state" : "translated",
+            "value" : "Упростите работу с менеджером буфера обмена"
           }
         },
         "tr" : {
@@ -3778,7 +3778,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Boring Notch"
           }
         },
@@ -3878,7 +3878,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "boring.notch"
           }
         },
@@ -3978,7 +3978,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Календарь"
           }
         },
@@ -4078,8 +4078,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Доступ к календарю запрещен. Пожалуйста, включите его в Системных настройках."
+            "state" : "translated",
+            "value" : "Доступ к календарю запрещён. Разрешите его в Системных настройках."
           }
         },
         "tr" : {
@@ -4178,7 +4178,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Календари"
           }
         },
@@ -4278,7 +4278,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Отмена"
           }
         },
@@ -4378,8 +4378,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Change media with horizontal gestures"
+            "state" : "translated",
+            "value" : "Переключать треки горизонтальными жестами"
           }
         },
         "tr" : {
@@ -4478,8 +4478,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Charging"
+            "state" : "translated",
+            "value" : "Заряжается"
           }
         },
         "tr" : {
@@ -4578,8 +4578,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Charging on Hold: Desktop Mode"
+            "state" : "translated",
+            "value" : "Зарядка приостановлена: настольный режим"
           }
         },
         "tr" : {
@@ -4678,7 +4678,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Проверить обновления…"
           }
         },
@@ -4778,8 +4778,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Выбрать источник музыки"
+            "state" : "translated",
+            "value" : "Выберите источник музыки"
           }
         },
         "tr" : {
@@ -4878,8 +4878,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Choose any color"
+            "state" : "translated",
+            "value" : "Выбрать любой цвет"
           }
         },
         "tr" : {
@@ -4978,8 +4978,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Choose between your system accent color or customize it with your own selection."
+            "state" : "translated",
+            "value" : "Используйте системный цвет акцента или выберите свой."
           }
         },
         "tr" : {
@@ -5078,8 +5078,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Choose which service to use when sharing files from the shelf. Click the shelf button to select files, or drag files onto it to share immediately."
+            "state" : "translated",
+            "value" : "Выберите сервис для отправки файлов с полки. Нажмите кнопку полки, чтобы выбрать файлы, или перетащите их на неё для немедленной отправки."
           }
         },
         "tr" : {
@@ -5178,8 +5178,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Circle"
+            "state" : "translated",
+            "value" : "Круг"
           }
         },
         "tr" : {
@@ -5278,8 +5278,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Clear slot"
+            "state" : "translated",
+            "value" : "Очистить ячейку"
           }
         },
         "tr" : {
@@ -5378,8 +5378,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Close"
+            "state" : "translated",
+            "value" : "Закрыть"
           }
         },
         "tr" : {
@@ -5478,8 +5478,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Close gesture"
+            "state" : "translated",
+            "value" : "Жест закрытия"
           }
         },
         "tr" : {
@@ -5578,8 +5578,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Closed Notch"
+            "state" : "translated",
+            "value" : "Свёрнутая панель"
           }
         },
         "tr" : {
@@ -5678,8 +5678,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Color Presets"
+            "state" : "translated",
+            "value" : "Готовые цвета"
           }
         },
         "tr" : {
@@ -5778,8 +5778,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Colored spectrogram"
+            "state" : "translated",
+            "value" : "Цветная спектрограмма"
           }
         },
         "tr" : {
@@ -5878,8 +5878,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Coming soon"
+            "state" : "translated",
+            "value" : "Скоро"
           }
         },
         "tr" : {
@@ -5978,7 +5978,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Продолжить"
           }
         },
@@ -6078,8 +6078,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Copy items on drag"
+            "state" : "translated",
+            "value" : "Копировать объекты при перетаскивании"
           }
         },
         "tr" : {
@@ -6178,8 +6178,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Corner radius scaling"
+            "state" : "translated",
+            "value" : "Масштаб скругления углов"
           }
         },
         "tr" : {
@@ -6278,8 +6278,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Currently selected: %@"
+            "state" : "translated",
+            "value" : "Выбрано: %@"
           }
         },
         "tr" : {
@@ -6378,8 +6378,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Custom"
+            "state" : "translated",
+            "value" : "Свой вариант"
           }
         },
         "tr" : {
@@ -6478,8 +6478,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Custom height"
+            "state" : "translated",
+            "value" : "Своя высота"
           }
         },
         "tr" : {
@@ -6578,8 +6578,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Custom music live activity animation"
+            "state" : "translated",
+            "value" : "Своя анимация активности при воспроизведении"
           }
         },
         "tr" : {
@@ -6678,8 +6678,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Custom notch size - %.0f"
+            "state" : "translated",
+            "value" : "Свой размер панели — %.0f"
           }
         },
         "tr" : {
@@ -6778,8 +6778,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Custom vizualizers (Lottie)"
+            "state" : "translated",
+            "value" : "Свои визуализаторы (Lottie)"
           }
         },
         "tr" : {
@@ -6878,8 +6878,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Customize in Settings"
+            "state" : "translated",
+            "value" : "Настроить в настройках"
           }
         },
         "tr" : {
@@ -6978,8 +6978,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Customize which controls appear in the music player. Volume expands when active."
+            "state" : "translated",
+            "value" : "Выберите элементы управления плеером. Регулятор громкости разворачивается при использовании."
           }
         },
         "tr" : {
@@ -7078,8 +7078,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Default"
+            "state" : "translated",
+            "value" : "По умолчанию"
           }
         },
         "tr" : {
@@ -7179,8 +7179,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Description"
+            "state" : "translated",
+            "value" : "Описание"
           }
         },
         "tr" : {
@@ -7280,8 +7280,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Disable"
+            "state" : "translated",
+            "value" : "Выключить"
           }
         },
         "tr" : {
@@ -7381,8 +7381,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Disabled"
+            "state" : "translated",
+            "value" : "Выключено"
           }
         },
         "tr" : {
@@ -7481,8 +7481,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Download"
+            "state" : "translated",
+            "value" : "Загрузить"
           }
         },
         "tr" : {
@@ -7582,8 +7582,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Downloads"
+            "state" : "translated",
+            "value" : "Загрузки"
           }
         },
         "tr" : {
@@ -7682,8 +7682,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Drag a control onto a slot"
+            "state" : "translated",
+            "value" : "Перетащите элемент управления в ячейку"
           }
         },
         "tr" : {
@@ -7782,8 +7782,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Drag items in the preview to reorder or drop from the palette"
+            "state" : "translated",
+            "value" : "Перетащите элементы в области предпросмотра, чтобы изменить порядок, или добавьте их из списка"
           }
         },
         "tr" : {
@@ -7882,8 +7882,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Drop files here"
+            "state" : "translated",
+            "value" : "Перетащите файлы сюда"
           }
         },
         "tr" : {
@@ -7982,8 +7982,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Easily copy, store, and manage your most-used content. Upgrade now for advanced features like multi-item storage and quick access!"
+            "state" : "translated",
+            "value" : "Копируйте, храните и упорядочивайте то, чем часто пользуетесь. В версии Pro доступны хранение нескольких объектов и быстрый доступ к ним."
           }
         },
         "tr" : {
@@ -8082,8 +8082,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Edit layout"
+            "state" : "translated",
+            "value" : "Изменить расположение"
           }
         },
         "tr" : {
@@ -8182,8 +8182,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable blur effect behind album art"
+            "state" : "translated",
+            "value" : "Размывать фон за обложкой"
           }
         },
         "tr" : {
@@ -8282,8 +8282,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable boring mirror"
+            "state" : "translated",
+            "value" : "Включить зеркало"
           }
         },
         "tr" : {
@@ -8383,8 +8383,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable colored spectrograms"
+            "state" : "translated",
+            "value" : "Включить цветные спектрограммы"
           }
         },
         "tr" : {
@@ -8483,8 +8483,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable gestures"
+            "state" : "translated",
+            "value" : "Включить жесты"
           }
         },
         "tr" : {
@@ -8583,8 +8583,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable glowing effect"
+            "state" : "translated",
+            "value" : "Включить свечение"
           }
         },
         "tr" : {
@@ -8683,8 +8683,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable haptic feedback"
+            "state" : "translated",
+            "value" : "Включить тактильный отклик"
           }
         },
         "tr" : {
@@ -8783,8 +8783,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable shelf"
+            "state" : "translated",
+            "value" : "Включить полку"
           }
         },
         "tr" : {
@@ -8883,8 +8883,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable window shadow"
+            "state" : "translated",
+            "value" : "Включить тень окна"
           }
         },
         "tr" : {
@@ -8983,8 +8983,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enhance your experience with HUDs"
+            "state" : "translated",
+            "value" : "Используйте всплывающие индикаторы"
           }
         },
         "tr" : {
@@ -9083,8 +9083,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enjoy your free time!"
+            "state" : "translated",
+            "value" : "Приятного отдыха!"
           }
         },
         "tr" : {
@@ -9183,8 +9183,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Expanded drag detection area"
+            "state" : "translated",
+            "value" : "Расширенная область обнаружения перетаскивания"
           }
         },
         "tr" : {
@@ -9283,8 +9283,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Extend hover area"
+            "state" : "translated",
+            "value" : "Расширить область наведения"
           }
         },
         "tr" : {
@@ -9384,8 +9384,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Extensions"
+            "state" : "translated",
+            "value" : "Расширения"
           }
         },
         "tr" : {
@@ -9484,8 +9484,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Files dropped on the shelf will be shared via this service"
+            "state" : "translated",
+            "value" : "Файлы, перетащенные на полку, будут отправлены через этот сервис"
           }
         },
         "tr" : {
@@ -9584,8 +9584,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Finish"
+            "state" : "translated",
+            "value" : "Готово"
           }
         },
         "tr" : {
@@ -9684,8 +9684,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Full screen behavior"
+            "state" : "translated",
+            "value" : "Поведение в полноэкранном режиме"
           }
         },
         "tr" : {
@@ -9784,8 +9784,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "General"
+            "state" : "translated",
+            "value" : "Основные"
           }
         },
         "tr" : {
@@ -9884,8 +9884,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gesture control"
+            "state" : "translated",
+            "value" : "Управление жестами"
           }
         },
         "tr" : {
@@ -9984,8 +9984,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gesture sensitivity"
+            "state" : "translated",
+            "value" : "Чувствительность жестов"
           }
         },
         "tr" : {
@@ -10084,8 +10084,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Get started"
+            "state" : "translated",
+            "value" : "Начать"
           }
         },
         "tr" : {
@@ -10184,7 +10184,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "GitHub"
           }
         },
@@ -10284,8 +10284,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Got it!"
+            "state" : "translated",
+            "value" : "Понятно!"
           }
         },
         "tr" : {
@@ -10384,8 +10384,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gradient"
+            "state" : "translated",
+            "value" : "Градиент"
           }
         },
         "tr" : {
@@ -10484,8 +10484,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide all-day events"
+            "state" : "translated",
+            "value" : "Скрывать события на весь день"
           }
         },
         "tr" : {
@@ -10584,8 +10584,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide completed reminders"
+            "state" : "translated",
+            "value" : "Скрывать выполненные напоминания"
           }
         },
         "tr" : {
@@ -10684,8 +10684,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide for all apps"
+            "state" : "translated",
+            "value" : "Скрывать для всех приложений"
           }
         },
         "tr" : {
@@ -10784,8 +10784,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide for media app only"
+            "state" : "translated",
+            "value" : "Скрывать только для приложения воспроизведения"
           }
         },
         "tr" : {
@@ -10884,8 +10884,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide from screen recording"
+            "state" : "translated",
+            "value" : "Скрывать при записи экрана"
           }
         },
         "tr" : {
@@ -10984,8 +10984,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hide title bar"
+            "state" : "translated",
+            "value" : "Скрывать строку заголовка"
           }
         },
         "tr" : {
@@ -11084,8 +11084,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hierarchical"
+            "state" : "translated",
+            "value" : "Иерархический"
           }
         },
         "tr" : {
@@ -11184,8 +11184,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "High"
+            "state" : "translated",
+            "value" : "Высокая"
           }
         },
         "tr" : {
@@ -11284,8 +11284,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hover delay"
+            "state" : "translated",
+            "value" : "Задержка при наведении"
           }
         },
         "tr" : {
@@ -11384,7 +11384,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "https://github.com/pear-devs/pear-desktop"
           }
         },
@@ -11484,8 +11484,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "HUD style"
+            "state" : "translated",
+            "value" : "Стиль индикаторов"
           }
         },
         "tr" : {
@@ -11584,8 +11584,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "HUDs"
+            "state" : "translated",
+            "value" : "Всплывающие индикаторы"
           }
         },
         "tr" : {
@@ -11684,8 +11684,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "In progress"
+            "state" : "translated",
+            "value" : "В процессе"
           }
         },
         "tr" : {
@@ -11784,8 +11784,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Inline"
+            "state" : "translated",
+            "value" : "Встроенный"
           }
         },
         "tr" : {
@@ -11885,8 +11885,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed extensions"
+            "state" : "translated",
+            "value" : "Установленные расширения"
           }
         },
         "tr" : {
@@ -11985,8 +11985,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Layout Preview"
+            "state" : "translated",
+            "value" : "Предпросмотр расположения"
           }
         },
         "tr" : {
@@ -12085,8 +12085,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Lottie JSON URL"
+            "state" : "translated",
+            "value" : "Ссылка на JSON-файл Lottie"
           }
         },
         "tr" : {
@@ -12185,8 +12185,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Low"
+            "state" : "translated",
+            "value" : "Низкая"
           }
         },
         "tr" : {
@@ -12285,8 +12285,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Low Power Mode"
+            "state" : "translated",
+            "value" : "Режим энергосбережения"
           }
         },
         "tr" : {
@@ -12385,8 +12385,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Made with 🫶🏻 by not so boring not.people"
+            "state" : "translated",
+            "value" : "Сделано с 🫶🏻 командой not so boring not.people"
           }
         },
         "tr" : {
@@ -12485,8 +12485,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mark as complete"
+            "state" : "translated",
+            "value" : "Отметить как выполненное"
           }
         },
         "tr" : {
@@ -12585,8 +12585,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mark as incomplete"
+            "state" : "translated",
+            "value" : "Отметить как невыполненное"
           }
         },
         "tr" : {
@@ -12685,8 +12685,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Match menu bar height"
+            "state" : "translated",
+            "value" : "По высоте строки меню"
           }
         },
         "tr" : {
@@ -12785,8 +12785,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Match menubar height"
+            "state" : "translated",
+            "value" : "По высоте строки меню"
           }
         },
         "tr" : {
@@ -12885,8 +12885,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Match real notch height"
+            "state" : "translated",
+            "value" : "По высоте выреза"
           }
         },
         "tr" : {
@@ -12985,8 +12985,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Max Capacity: %lld%%"
+            "state" : "translated",
+            "value" : "Макс. ёмкость: %lld%%"
           }
         },
         "tr" : {
@@ -13085,8 +13085,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media"
+            "state" : "translated",
+            "value" : "Медиа"
           }
         },
         "tr" : {
@@ -13185,8 +13185,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media controls"
+            "state" : "translated",
+            "value" : "Управление воспроизведением"
           }
         },
         "tr" : {
@@ -13285,8 +13285,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media inactivity timeout"
+            "state" : "translated",
+            "value" : "Время ожидания при отсутствии воспроизведения"
           }
         },
         "tr" : {
@@ -13385,8 +13385,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media playback live activity"
+            "state" : "translated",
+            "value" : "Индикатор воспроизведения"
           }
         },
         "tr" : {
@@ -13485,8 +13485,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media Source"
+            "state" : "translated",
+            "value" : "Источник воспроизведения"
           }
         },
         "tr" : {
@@ -13585,8 +13585,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Medium"
+            "state" : "translated",
+            "value" : "Средняя"
           }
         },
         "tr" : {
@@ -13685,8 +13685,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mic %@"
+            "state" : "translated",
+            "value" : "Микрофон %@"
           }
         },
         "tr" : {
@@ -13785,8 +13785,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mirror"
+            "state" : "translated",
+            "value" : "Зеркало"
           }
         },
         "tr" : {
@@ -13885,8 +13885,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mirror shape"
+            "state" : "translated",
+            "value" : "Форма зеркала"
           }
         },
         "tr" : {
@@ -13985,8 +13985,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "More"
+            "state" : "translated",
+            "value" : "Ещё"
           }
         },
         "tr" : {
@@ -14085,8 +14085,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Music Source"
+            "state" : "translated",
+            "value" : "Источник музыки"
           }
         },
         "tr" : {
@@ -14185,8 +14185,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "muted"
+            "state" : "translated",
+            "value" : "звук выключен"
           }
         },
         "tr" : {
@@ -14285,8 +14285,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Muted"
+            "state" : "translated",
+            "value" : "Звук выключен"
           }
         },
         "tr" : {
@@ -14385,8 +14385,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Name"
+            "state" : "translated",
+            "value" : "Название"
           }
         },
         "tr" : {
@@ -14485,8 +14485,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Never hide"
+            "state" : "translated",
+            "value" : "Никогда не скрывать"
           }
         },
         "tr" : {
@@ -14585,8 +14585,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No custom animation available"
+            "state" : "translated",
+            "value" : "Своя анимация недоступна"
           }
         },
         "tr" : {
@@ -14685,8 +14685,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No custom visualizer"
+            "state" : "translated",
+            "value" : "Нет своего визуализатора"
           }
         },
         "tr" : {
@@ -14785,8 +14785,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No events"
+            "state" : "translated",
+            "value" : "Нет событий"
           }
         },
         "tr" : {
@@ -14885,8 +14885,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No events today"
+            "state" : "translated",
+            "value" : "Сегодня нет событий"
           }
         },
         "tr" : {
@@ -14986,8 +14986,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No extension installed"
+            "state" : "translated",
+            "value" : "Расширения не установлены"
           }
         },
         "tr" : {
@@ -15086,8 +15086,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Not Now"
+            "state" : "translated",
+            "value" : "Не сейчас"
           }
         },
         "tr" : {
@@ -15186,8 +15186,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Notch behavior"
+            "state" : "translated",
+            "value" : "Поведение панели"
           }
         },
         "tr" : {
@@ -15286,8 +15286,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Notch height on non-notch displays"
+            "state" : "translated",
+            "value" : "Высота панели на дисплеях без выреза"
           }
         },
         "tr" : {
@@ -15386,8 +15386,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Notch height on notch displays"
+            "state" : "translated",
+            "value" : "Высота панели на дисплеях с вырезом"
           }
         },
         "tr" : {
@@ -15486,8 +15486,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Notch sizing"
+            "state" : "translated",
+            "value" : "Размер панели"
           }
         },
         "tr" : {
@@ -15586,8 +15586,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open Calendar Settings"
+            "state" : "translated",
+            "value" : "Открыть настройки календаря"
           }
         },
         "tr" : {
@@ -15686,8 +15686,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open Notch"
+            "state" : "translated",
+            "value" : "Развёрнутая панель"
           }
         },
         "tr" : {
@@ -15786,8 +15786,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open notch on hover"
+            "state" : "translated",
+            "value" : "Открывать панель при наведении"
           }
         },
         "tr" : {
@@ -15886,8 +15886,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open Reminder Settings"
+            "state" : "translated",
+            "value" : "Открыть настройки напоминаний"
           }
         },
         "tr" : {
@@ -15986,8 +15986,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open shelf by default if items are present"
+            "state" : "translated",
+            "value" : "По умолчанию открывать полку, если на ней есть объекты"
           }
         },
         "tr" : {
@@ -16086,8 +16086,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Option key behaviour"
+            "state" : "translated",
+            "value" : "Действие клавиши Option"
           }
         },
         "tr" : {
@@ -16186,8 +16186,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pick a Color"
+            "state" : "translated",
+            "value" : "Выбрать цвет"
           }
         },
         "tr" : {
@@ -16286,8 +16286,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Plugged In"
+            "state" : "translated",
+            "value" : "Подключено к питанию"
           }
         },
         "tr" : {
@@ -16386,8 +16386,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Preferred display"
+            "state" : "translated",
+            "value" : "Предпочитаемый дисплей"
           }
         },
         "tr" : {
@@ -16486,8 +16486,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Progress bar style"
+            "state" : "translated",
+            "value" : "Стиль полосы воспроизведения"
           }
         },
         "tr" : {
@@ -16586,8 +16586,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quick Share"
+            "state" : "translated",
+            "value" : "Быстрая отправка"
           }
         },
         "tr" : {
@@ -16686,8 +16686,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quick Share Service"
+            "state" : "translated",
+            "value" : "Сервис быстрой отправки"
           }
         },
         "tr" : {
@@ -16786,8 +16786,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quit"
+            "state" : "translated",
+            "value" : "Завершить"
           }
         },
         "tr" : {
@@ -16886,8 +16886,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Quit app"
+            "state" : "translated",
+            "value" : "Завершить работу приложения"
           }
         },
         "tr" : {
@@ -16986,8 +16986,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Release name"
+            "state" : "translated",
+            "value" : "Название выпуска"
           }
         },
         "tr" : {
@@ -17086,8 +17086,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Remember last tab"
+            "state" : "translated",
+            "value" : "Запоминать последнюю вкладку"
           }
         },
         "tr" : {
@@ -17186,8 +17186,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminder access is denied. Please enable it in System Settings."
+            "state" : "translated",
+            "value" : "Доступ к напоминаниям запрещён. Разрешите его в Системных настройках."
           }
         },
         "tr" : {
@@ -17286,8 +17286,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminders"
+            "state" : "translated",
+            "value" : "Напоминания"
           }
         },
         "tr" : {
@@ -17386,8 +17386,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Remove from shelf after dragging"
+            "state" : "translated",
+            "value" : "Удалять с полки после перетаскивания"
           }
         },
         "tr" : {
@@ -17486,8 +17486,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Replace system HUD"
+            "state" : "translated",
+            "value" : "Заменять системные индикаторы"
           }
         },
         "tr" : {
@@ -17586,8 +17586,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Replaces the standard macOS volume, display brightness, and keyboard brightness HUDs with a custom design."
+            "state" : "translated",
+            "value" : "Заменяет стандартные индикаторы громкости, яркости дисплея и подсветки клавиатуры macOS."
           }
         },
         "tr" : {
@@ -17686,8 +17686,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Request Accessibility"
+            "state" : "translated",
+            "value" : "Запросить универсальный доступ"
           }
         },
         "tr" : {
@@ -17786,8 +17786,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reset to Defaults"
+            "state" : "translated",
+            "value" : "Восстановить настройки по умолчанию"
           }
         },
         "tr" : {
@@ -17887,8 +17887,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Restart"
+            "state" : "translated",
+            "value" : "Перезапустить"
           }
         },
         "tr" : {
@@ -17987,8 +17987,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Restart Boring Notch"
+            "state" : "translated",
+            "value" : "Перезапустить Boring Notch"
           }
         },
         "tr" : {
@@ -18088,8 +18088,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Running"
+            "state" : "translated",
+            "value" : "Запущено"
           }
         },
         "tr" : {
@@ -18188,8 +18188,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Select the music source you want to use. You can change this later in the app settings."
+            "state" : "translated",
+            "value" : "Выберите источник музыки. Его можно изменить позже в настройках приложения."
           }
         },
         "tr" : {
@@ -18288,8 +18288,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "selected"
+            "state" : "translated",
+            "value" : "выбрано"
           }
         },
         "tr" : {
@@ -18388,8 +18388,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Selected animation"
+            "state" : "translated",
+            "value" : "Выбранная анимация"
           }
         },
         "tr" : {
@@ -18488,8 +18488,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Settings"
+            "state" : "translated",
+            "value" : "Настройки"
           }
         },
         "tr" : {
@@ -18588,8 +18588,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Shelf"
+            "state" : "translated",
+            "value" : "Полка"
           }
         },
         "tr" : {
@@ -18688,8 +18688,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Shortcuts"
+            "state" : "translated",
+            "value" : "Сочетания клавиш"
           }
         },
         "tr" : {
@@ -18788,8 +18788,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show battery indicator"
+            "state" : "translated",
+            "value" : "Показывать индикатор аккумулятора"
           }
         },
         "tr" : {
@@ -18888,8 +18888,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show battery percentage"
+            "state" : "translated",
+            "value" : "Показывать процент заряда"
           }
         },
         "tr" : {
@@ -18988,8 +18988,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show calendar"
+            "state" : "translated",
+            "value" : "Показывать календарь"
           }
         },
         "tr" : {
@@ -19088,8 +19088,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show cool face animation while inactive"
+            "state" : "translated",
+            "value" : "Показывать анимацию с эмодзи при бездействии"
           }
         },
         "tr" : {
@@ -19188,8 +19188,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show HUD in open notch"
+            "state" : "translated",
+            "value" : "Показывать индикаторы в развёрнутой панели"
           }
         },
         "tr" : {
@@ -19288,8 +19288,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show lyrics below artist name"
+            "state" : "translated",
+            "value" : "Показывать текст песни под именем исполнителя"
           }
         },
         "tr" : {
@@ -19388,8 +19388,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show menu bar icon"
+            "state" : "translated",
+            "value" : "Показывать значок в строке меню"
           }
         },
         "tr" : {
@@ -19488,8 +19488,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show music live activity"
+            "state" : "translated",
+            "value" : "Показывать индикатор воспроизведения"
           }
         },
         "tr" : {
@@ -19588,8 +19588,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show notch on lock screen"
+            "state" : "translated",
+            "value" : "Показывать панель на экране блокировки"
           }
         },
         "tr" : {
@@ -19688,8 +19688,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show on all displays"
+            "state" : "translated",
+            "value" : "Показывать на всех дисплеях"
           }
         },
         "tr" : {
@@ -19788,8 +19788,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show percentage"
+            "state" : "translated",
+            "value" : "Показывать проценты"
           }
         },
         "tr" : {
@@ -19888,8 +19888,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show power status icons"
+            "state" : "translated",
+            "value" : "Показывать значки состояния питания"
           }
         },
         "tr" : {
@@ -19988,8 +19988,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show power status notifications"
+            "state" : "translated",
+            "value" : "Показывать уведомления о состоянии питания"
           }
         },
         "tr" : {
@@ -20088,8 +20088,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show settings icon in notch"
+            "state" : "translated",
+            "value" : "Показывать значок настроек на панели"
           }
         },
         "tr" : {
@@ -20188,8 +20188,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Show sneak peek on playback changes"
+            "state" : "translated",
+            "value" : "Кратко показывать сведения при изменении воспроизведения"
           }
         },
         "tr" : {
@@ -20288,8 +20288,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Slider color"
+            "state" : "translated",
+            "value" : "Цвет ползунка"
           }
         },
         "tr" : {
@@ -20388,8 +20388,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sneak Peek shows the media title and artist under the notch for a few seconds."
+            "state" : "translated",
+            "value" : "Название композиции и имя исполнителя на несколько секунд появляются под панелью."
           }
         },
         "tr" : {
@@ -20488,8 +20488,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sneak Peek Style"
+            "state" : "translated",
+            "value" : "Стиль краткого показа сведений"
           }
         },
         "tr" : {
@@ -20588,8 +20588,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Software updates"
+            "state" : "translated",
+            "value" : "Обновления приложения"
           }
         },
         "tr" : {
@@ -20688,8 +20688,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Speed"
+            "state" : "translated",
+            "value" : "Скорость"
           }
         },
         "tr" : {
@@ -20788,8 +20788,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Square"
+            "state" : "translated",
+            "value" : "Квадрат"
           }
         },
         "tr" : {
@@ -20889,8 +20889,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Stopped"
+            "state" : "translated",
+            "value" : "Остановлено"
           }
         },
         "tr" : {
@@ -20990,8 +20990,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Support Us"
+            "state" : "translated",
+            "value" : "Поддержать проект"
           }
         },
         "tr" : {
@@ -21090,8 +21090,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "System"
+            "state" : "translated",
+            "value" : "Система"
           }
         },
         "tr" : {
@@ -21190,8 +21190,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "System features"
+            "state" : "translated",
+            "value" : "Системные функции"
           }
         },
         "tr" : {
@@ -21290,8 +21290,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Time to Full Charge: %lld min"
+            "state" : "translated",
+            "value" : "До полной зарядки: %lld мин"
           }
         },
         "tr" : {
@@ -21390,8 +21390,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Tint progress bar with accent color"
+            "state" : "translated",
+            "value" : "Использовать цвет акцента для полосы воспроизведения"
           }
         },
         "tr" : {
@@ -21490,8 +21490,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Toggle Notch Open:"
+            "state" : "translated",
+            "value" : "Открыть или закрыть панель:"
           }
         },
         "tr" : {
@@ -21590,8 +21590,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Toggle Sneak Peek:"
+            "state" : "translated",
+            "value" : "Показать или скрыть сведения о треке:"
           }
         },
         "tr" : {
@@ -21690,8 +21690,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Two-finger swipe up on notch to close, two-finger swipe down on notch to open when **Open notch on hover** option is disabled"
+            "state" : "translated",
+            "value" : "Когда параметр **Открывать панель при наведении** выключен, смахните двумя пальцами вверх по панели, чтобы закрыть её, или вниз, чтобы открыть."
           }
         },
         "tr" : {
@@ -21791,8 +21791,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Uninstall"
+            "state" : "translated",
+            "value" : "Удалить"
           }
         },
         "tr" : {
@@ -21891,8 +21891,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unlock advanced features and improve your experience. Upgrade now for more customizations!"
+            "state" : "translated",
+            "value" : "Перейдите на Pro, чтобы открыть дополнительные функции и настройки."
           }
         },
         "tr" : {
@@ -21991,8 +21991,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "unmuted"
+            "state" : "translated",
+            "value" : "звук включён"
           }
         },
         "tr" : {
@@ -22091,8 +22091,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unmuted"
+            "state" : "translated",
+            "value" : "Звук включён"
           }
         },
         "tr" : {
@@ -22191,8 +22191,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Upgrade to Pro"
+            "state" : "translated",
+            "value" : "Перейти на Pro"
           }
         },
         "tr" : {
@@ -22291,8 +22291,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Use music visualizer spectrogram"
+            "state" : "translated",
+            "value" : "Показывать спектрограмму"
           }
         },
         "tr" : {
@@ -22391,8 +22391,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Use your macOS system accent color"
+            "state" : "translated",
+            "value" : "Использовать системный цвет акцента macOS"
           }
         },
         "tr" : {
@@ -22491,8 +22491,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Using System Accent"
+            "state" : "translated",
+            "value" : "Используется системный цвет акцента"
           }
         },
         "tr" : {
@@ -22591,8 +22591,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Version"
+            "state" : "translated",
+            "value" : "Версия"
           }
         },
         "tr" : {
@@ -22691,8 +22691,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Version info"
+            "state" : "translated",
+            "value" : "Сведения о версии"
           }
         },
         "tr" : {
@@ -22791,8 +22791,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "View on GitHub: pear-devs/pear-desktop"
+            "state" : "translated",
+            "value" : "Открыть на GitHub: pear-devs/pear-desktop"
           }
         },
         "tr" : {
@@ -22891,8 +22891,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Welcome"
+            "state" : "translated",
+            "value" : "Добро пожаловать"
           }
         },
         "tr" : {
@@ -22991,8 +22991,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What's New"
+            "state" : "translated",
+            "value" : "Что нового"
           }
         },
         "tr" : {
@@ -23091,8 +23091,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Window Appearance"
+            "state" : "translated",
+            "value" : "Внешний вид окна"
           }
         },
         "tr" : {
@@ -23191,8 +23191,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Window Behavior"
+            "state" : "translated",
+            "value" : "Поведение окна"
           }
         },
         "tr" : {
@@ -23291,8 +23291,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You can now enjoy the app. If you want to tweak things further, you can always visit the settings."
+            "state" : "translated",
+            "value" : "Приложение готово к работе. Изменить параметры можно в настройках."
           }
         },
         "tr" : {
@@ -23391,8 +23391,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You're All Set!"
+            "state" : "translated",
+            "value" : "Всё готово!"
           }
         },
         "tr" : {
@@ -23491,8 +23491,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your macOS system accent color"
+            "state" : "translated",
+            "value" : "Системный цвет акцента macOS"
           }
         },
         "tr" : {
@@ -23591,8 +23591,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "YouTube Music requires this third-party app to be installed: "
+            "state" : "translated",
+            "value" : "Для YouTube Music нужно установить стороннее приложение: "
           }
         },
         "tr" : {
@@ -23611,6 +23611,1062 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "YouTube 音乐需要安装此第三方应用程序： "
+          }
+        }
+      }
+    },
+    " (default)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (по умолчанию)"
+          }
+        }
+      }
+    },
+    "Accessibility access is required to replace system notifications with the Boring Notch HUD. This allows the app to intercept media and brightness events to display custom HUD overlays." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы заменить системные индикаторы индикаторами Boring Notch, разрешите приложению универсальный доступ. Так приложение сможет реагировать на команды управления воспроизведением и яркостью и показывать свои индикаторы."
+          }
+        }
+      }
+    },
+    "Accessibility access is used only to improve media and brightness notifications. No data is collected or shared." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Универсальный доступ используется только для показа индикаторов воспроизведения и яркости. Данные не собираются и не передаются."
+          }
+        }
+      }
+    },
+    "Actual Size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исходный размер"
+          }
+        }
+      }
+    },
+    "Background Removal Failed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось удалить фон"
+          }
+        }
+      }
+    },
+    "Backlight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсветка клавиатуры"
+          }
+        }
+      }
+    },
+    "Backward 15s" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На 15 с назад"
+          }
+        }
+      }
+    },
+    "Beta" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бета"
+          }
+        }
+      }
+    },
+    "Boring Notch Settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки Boring Notch"
+          }
+        }
+      }
+    },
+    "Boring Notch can show all your upcoming events in one place. Access to your calendar is needed to display your schedule." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boring Notch может показать все предстоящие события в одном месте. Для показа расписания нужен доступ к календарю."
+          }
+        }
+      }
+    },
+    "Boring Notch can show your scheduled reminders alongside your calendar events. Access to Reminders is needed to display your reminders." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boring Notch может показывать запланированные напоминания рядом с событиями календаря. Для этого нужен доступ к приложению «Напоминания»."
+          }
+        }
+      }
+    },
+    "Boring Notch includes a mirror feature that lets you quickly check your appearance using your camera, right from the notch. Camera access is required only to show this live preview. You can turn the mirror feature on or off at any time in the app." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зеркало Boring Notch показывает изображение с камеры прямо на панели. Доступ к камере нужен только для показа изображения в реальном времени. Зеркало можно включить или выключить в настройках приложения."
+          }
+        }
+      }
+    },
+    "Brightness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Яркость"
+          }
+        }
+      }
+    },
+    "Camera Access Required" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Требуется доступ к камере"
+          }
+        }
+      }
+    },
+    "Charging battery" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккумулятор заряжается"
+          }
+        }
+      }
+    },
+    "Checkout" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подробнее"
+          }
+        }
+      }
+    },
+    "Choose Application" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать приложение"
+          }
+        }
+      }
+    },
+    "Choose an application to open the document \"%@\"." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите приложение, в котором нужно открыть документ «%@»."
+          }
+        }
+      }
+    },
+    "Choose files to share via %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите файлы, которыми хотите поделиться через %@."
+          }
+        }
+      }
+    },
+    "Compress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сжать"
+          }
+        }
+      }
+    },
+    "Compression:" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сжатие:"
+          }
+        }
+      }
+    },
+    "Connects directly to the Apple Music app." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключается напрямую к приложению Apple Music."
+          }
+        }
+      }
+    },
+    "Connects directly to the Spotify app." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключается напрямую к приложению Spotify."
+          }
+        }
+      }
+    },
+    "Convert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Преобразовать"
+          }
+        }
+      }
+    },
+    "Convert Image" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Преобразование изображения"
+          }
+        }
+      }
+    },
+    "Convert Image…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Преобразовать изображение…"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
+          }
+        }
+      }
+    },
+    "Copy Path" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать путь"
+          }
+        }
+      }
+    },
+    "Create PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать PDF"
+          }
+        }
+      }
+    },
+    "Custom..." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свой размер…"
+          }
+        }
+      }
+    },
+    "Empty slot" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пустая ячейка"
+          }
+        }
+      }
+    },
+    "Enable Accessibility Access" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите универсальный доступ"
+          }
+        }
+      }
+    },
+    "Enable Calendar Access" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите доступ к календарю"
+          }
+        }
+      }
+    },
+    "Enable Camera Access" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите доступ к камере"
+          }
+        }
+      }
+    },
+    "Enable Reminders Access" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите доступ к напоминаниям"
+          }
+        }
+      }
+    },
+    "Exit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти"
+          }
+        }
+      }
+    },
+    "Favorite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В избранное"
+          }
+        }
+      }
+    },
+    "Format:" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Формат:"
+          }
+        }
+      }
+    },
+    "Forward 15s" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На 15 с вперёд"
+          }
+        }
+      }
+    },
+    "Full charge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полностью заряжен"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть"
+          }
+        }
+      }
+    },
+    "Image Actions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Действия с изображением"
+          }
+        }
+      }
+    },
+    "Image Conversion Failed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось преобразовать изображение"
+          }
+        }
+      }
+    },
+    "Image Size:" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер:"
+          }
+        }
+      }
+    },
+    "Large" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Большой"
+          }
+        }
+      }
+    },
+    "Launch at login" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускать при входе в систему"
+          }
+        }
+      }
+    },
+    "Low Power: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Режим энергосбережения: %@"
+          }
+        }
+      }
+    },
+    "Match album art" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Под цвет обложки"
+          }
+        }
+      }
+    },
+    "Mic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Микрофон"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следующий"
+          }
+        }
+      }
+    },
+    "No Action" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без действия"
+          }
+        }
+      }
+    },
+    "No Compatible Apps Found" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Совместимые приложения не найдены"
+          }
+        }
+      }
+    },
+    "Not charging" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зарядка приостановлена"
+          }
+        }
+      }
+    },
+    "Now Playing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас играет"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ОК"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "выключен"
+          }
+        }
+      }
+    },
+    "On" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "включён"
+          }
+        }
+      }
+    },
+    "Onboarding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Первоначальная настройка"
+          }
+        }
+      }
+    },
+    "Open" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть настройки"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть Системные настройки"
+          }
+        }
+      }
+    },
+    "Open With" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть в приложении"
+          }
+        }
+      }
+    },
+    "Other…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другое…"
+          }
+        }
+      }
+    },
+    "PDF Creation Failed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось создать PDF"
+          }
+        }
+      }
+    },
+    "PRO" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO"
+          }
+        }
+      }
+    },
+    "Play/Pause" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Воспроизвести или приостановить"
+          }
+        }
+      }
+    },
+    "Player tinting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тонировать плеер"
+          }
+        }
+      }
+    },
+    "Please allow camera access in System Settings to use the mirror feature." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы пользоваться зеркалом, разрешите доступ к камере в Системных настройках."
+          }
+        }
+      }
+    },
+    "Please allow camera access in System Settings." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите доступ к камере в Системных настройках."
+          }
+        }
+      }
+    },
+    "Preserve Metadata" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранять метаданные"
+          }
+        }
+      }
+    },
+    "Previous" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предыдущий"
+          }
+        }
+      }
+    },
+    "Quick Look" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрый просмотр"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        }
+      }
+    },
+    "Remove Background" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить фон"
+          }
+        }
+      }
+    },
+    "Rename" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать"
+          }
+        }
+      }
+    },
+    "Rename File" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать файл"
+          }
+        }
+      }
+    },
+    "Repeat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повтор"
+          }
+        }
+      }
+    },
+    "Requires a third-party client with API plugin enabled." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Требуется сторонний клиент с включённым плагином API."
+          }
+        }
+      }
+    },
+    "Select Files for %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите файлы для отправки через %@"
+          }
+        }
+      }
+    },
+    "Share…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться…"
+          }
+        }
+      }
+    },
+    "Show HUD" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать индикатор"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать в Finder"
+          }
+        }
+      }
+    },
+    "Shuffle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перемешать"
+          }
+        }
+      }
+    },
+    "Small" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маленький"
+          }
+        }
+      }
+    },
+    "Unplugged" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключено от питания"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Громкость"
+          }
+        }
+      }
+    },
+    "White" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Белый"
+          }
+        }
+      }
+    },
+    "Works with most media apps, including browsers, to detect what's playing. Note: This may be removed in a future macOS version." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Определяет, что воспроизводится в большинстве приложений, включая браузеры. Эта возможность может исчезнуть в будущих версиях macOS."
+          }
+        }
+      }
+    },
+    "Your calendar data is only used to show your events and is never shared." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Данные календаря используются только для показа событий и никому не передаются."
+          }
+        }
+      }
+    },
+    "Your camera is never used without your consent, and nothing is recorded or stored." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Камера используется только с вашего согласия. Изображение не записывается и не сохраняется."
+          }
+        }
+      }
+    },
+    "Your reminders data is only used to show your reminders and is never shared." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Данные напоминаний используются только для их показа и никому не передаются."
+          }
+        }
+      }
+    },
+    "e.g., 1920" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "напр., 1920"
+          }
+        }
+      }
+    },
+    "unkown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "неизвестно"
+          }
+        }
+      }
+    },
+    "Always Open With" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всегда открывать в этом приложении"
+          }
+        }
+      }
+    },
+    "Enable:" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить:"
+          }
+        }
+      }
+    },
+    "System Share Menu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Системное меню «Поделиться»"
           }
         }
       }

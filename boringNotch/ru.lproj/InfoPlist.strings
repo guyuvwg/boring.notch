@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "Boring Notch использует Apple Events для управления музыкой.";
+"NSCalendarsUsageDescription" = "Boring Notch показывает предстоящие события из календаря.";
+"NSCameraUsageDescription" = "Boring Notch использует камеру, чтобы показывать изображение в режиме зеркала.";
+"NSRemindersUsageDescription" = "Boring Notch показывает запланированные напоминания в календаре.";
